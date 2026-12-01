@@ -8,7 +8,7 @@
 body {
   font-family: "Segoe UI", "Inter", Arial, sans-serif;
   min-height: 100vh;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #e9efee;
   display: flex;
   justify-content: center;
   align-items: flex-start;
@@ -60,7 +60,7 @@ body {
 }
 
 .add-form input:focus {
-  border-color: #667eea;
+  border-color: #0f766e;
 }
 
 .add-form button {
@@ -68,7 +68,7 @@ body {
   font-size: 15px;
   font-weight: 600;
   color: #ffffff;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #0f766e;
   border: none;
   border-radius: 12px;
   cursor: pointer;
@@ -102,7 +102,7 @@ body {
 
 .filter.active {
   color: #ffffff;
-  background: #667eea;
+  background: #0f766e;
 }
 
 /* ---------- The list ---------- */
@@ -140,7 +140,7 @@ body {
 .todo-label input[type="checkbox"] {
   width: 18px;
   height: 18px;
-  accent-color: #667eea;
+  accent-color: #0f766e;
   cursor: pointer;
   flex-shrink: 0;
 }
@@ -174,7 +174,7 @@ body {
 }
 
 .actions .edit {
-  color: #667eea;
+  color: #0f766e;
   background: #eceafb;
 }
 
@@ -193,7 +193,7 @@ body {
 
 .actions .save {
   color: #ffffff;
-  background: #667eea;
+  background: #0f766e;
 }
 
 .actions .cancel {
@@ -210,7 +210,7 @@ body {
   flex: 1;
   padding: 8px 12px;
   font-size: 15px;
-  border: 2px solid #667eea;
+  border: 2px solid #0f766e;
   border-radius: 10px;
   outline: none;
 }
